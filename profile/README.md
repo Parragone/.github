@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://parragone.r2.cloud.cymru/logo/webp/Parragone-Logo-Full-B.webp">
-    <img alt="Parragone Systems" src="https://parragone.r2.cloud.cymru/logo/webp/Parragone-Logo-Full-B.webp" width="260">
+    <img alt="Parragone Systems" src="https://parragone.r2.cloud.cymru/logo/webp/Parragone-Logo-Black.webp" width="260">
   </picture>
 </p>
 
